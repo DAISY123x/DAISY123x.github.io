@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>啊彪 · DAISY123x | 软件工程 · 后端与工程化</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e6e8ee;--muted:#98a2b3;--accent:#6ea8fe}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);letter-spacing:.12em;font-size:13px;text-transform:uppercase;margin:0 0 12px}
+h1{font-size:44px;line-height:1.2;margin:0 0 16px}
+.sub{color:var(--muted);font-size:18px;max-width:640px;margin:0}
+nav.top{margin-top:28px;display:flex;gap:20px;font-size:15px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+h2{font-size:14px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:0 0 20px;font-weight:600}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card .meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+.card p{margin:0 0 12px;color:#c9cfda}
+ul.clean{margin:0;padding-left:18px;color:#c9cfda}
+ul.clean li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tag{font-size:13px;color:#cfe0ff;background:rgba(110,168,254,.12);border:1px solid rgba(110,168,254,.28);border-radius:999px;padding:3px 12px}
+footer{padding:36px 0 56px;color:var(--muted);font-size:14px}
+@media(max-width:600px){h1{font-size:32px}header{padding-top:48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Software Engineering · Student</p>
+  <h1>啊彪 / DAISY123x</h1>
+  <p class="sub">软件工程专业本科生，关注后端开发与工程化实践。喜欢把服务器部署、网络协议和排障这些“麻烦事”亲手折腾明白。</p>
+  <nav class="top">
+    <a href="#about">关于</a>
+    <a href="#projects">项目</a>
+    <a href="#skills">技能</a>
+    <a href="https://github.com/DAISY123x" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>关于我</h2>
+  <div class="card">
+    <p>2027 届软件工程本科生，正在系统地学习后端开发、Linux 运维与 AI 应用工程化。比起停留在教程里，更习惯用一个真实的小项目把整条链路走通：从服务端部署、TLS 与 DNS 配置，到客户端接入和问题排查。</p>
+    <p>目前在做的事情：打磨自己的自建 VPS 接入方案与配置管理工具；同时学习 Java 后端、Python 与 FastAPI，把工程实践里的每一步都记录下来。</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>项目</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>vps-access — 自建 VPS 接入与配置管理</h3>
+      <div class="meta">个人项目 · Linux / 网络 / Python</div>
+      <p>把一台海外 VPS 变成稳定可用的私人网络入口，并把整套配置做成“单一配置文件 + 生成器”的可维护方案。</p>
+      <ul class="clean">
+        <li>服务端：VLESS + TLS 节点部署脚本、证书与端口配置、DNS 与 IPv6 排障记录</li>
+        <li>客户端：一份 YAML 统一管理节点，生成器自动产出 Windows Clash Verge 与安卓 CMFA 配置</li>
+        <li>踩坑沉淀：SNI、证书校验、DNS 泄漏等问题的排查过程全部留档</li>
+      </ul>
+      <div class="tags"><span class="tag">Linux</span><span class="tag">TLS</span><span class="tag">DNS</span><span class="tag">Python</span><span class="tag">Clash</span></div>
+    </div>
+    <div class="card">
+      <h3>AnoteLog — 个人笔记与记录工具</h3>
+      <div class="meta">个人项目 · 持续完善中</div>
+      <p>一个用于日常记录与学习笔记的小工具，用来把自己的学习过程沉淀下来，目前仍在迭代。</p>
+      <div class="tags"><span class="tag">Side Project</span><span class="tag">笔记</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>技能与学习方向</h2>
+  <div class="card">
+    <ul class="clean">
+      <li><strong>后端：</strong>Java（Spring 基础）、Python、FastAPI，正在深入学习服务端工程化</li>
+      <li><strong>系统与网络：</strong>Linux 常用运维、SSH、TLS 证书、DNS 解析与排障</li>
+      <li><strong>工具：</strong>Git / GitHub、Docker（学习中）、Clash / mihomo 配置</li>
+      <li><strong>方向：</strong>AI 应用开发与 Agent 工程化</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 啊彪 (DAISY123x) · 本站托管于 GitHub Pages</p>
+</footer>
+</div>
+</body>
+</html>
